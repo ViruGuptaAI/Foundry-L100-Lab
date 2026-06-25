@@ -1,0 +1,31 @@
+PRODUCT FAQ - Contoso Cloud Platform
+
+Q: What is Contoso Cloud Platform?
+A: Contoso Cloud Platform is an enterprise-grade cloud computing solution that provides infrastructure as a service (IaaS), platform as a service (PaaS), and software as a service (SaaS) capabilities for businesses of all sizes.
+
+Q: What are the available pricing tiers?
+A: We offer three tiers:
+- Starter: $99/month - Up to 10 users, 100GB storage, basic support
+- Professional: $499/month - Up to 100 users, 1TB storage, priority support
+- Enterprise: Custom pricing - Unlimited users, unlimited storage, dedicated support
+
+Q: How do I migrate my existing applications?
+A: We provide a Migration Toolkit that supports:
+1. Lift-and-shift migrations for VMs
+2. Database migration with near-zero downtime
+3. Application modernization with containers
+4. Hybrid cloud connectivity options
+
+Q: What security certifications does the platform have?
+A: Contoso Cloud Platform holds:
+- SOC 2 Type II certification
+- ISO 27001 compliance
+- HIPAA compliance (Healthcare tier)
+- GDPR compliance for EU data residency
+- FedRAMP authorization (Government tier)
+
+Q: What is the SLA guarantee?
+A: We guarantee 99.99% uptime for production workloads on Professional and Enterprise tiers. Starter tier SLA is 99.9%.
+
+Q: How does auto-scaling work?
+A: Auto-scaling monitors your application metrics (CPU, memory, request count) and automatically adjusts compute resources. You set minimum and maximum instance counts, and scaling rules based on metric thresholds.

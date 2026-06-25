@@ -1,0 +1,45 @@
+NEW EMPLOYEE ONBOARDING GUIDE - Contoso Technologies
+
+WEEK 1: GETTING STARTED
+========================
+Day 1:
+- Collect laptop and badge from IT desk (Building A, Floor 2)
+- Complete HR paperwork in the onboarding portal
+- Set up email and Teams access
+- Meet your manager and team
+
+Day 2-3:
+- Complete mandatory security training (2 hours)
+- Set up development environment
+- Review team wiki and documentation
+- Shadow a team member
+
+Day 4-5:
+- Attend company orientation session
+- Complete compliance training modules
+- Get access to project repositories
+- First 1:1 with your manager
+
+WEEK 2: DEEP DIVE
+==================
+- Begin assigned onboarding project
+- Attend architecture overview sessions
+- Set up CI/CD pipeline access
+- Complete remaining training modules
+
+TOOLS AND ACCESS
+================
+- Email: Outlook via Microsoft 365
+- Chat: Microsoft Teams
+- Code: GitHub Enterprise
+- CI/CD: Azure DevOps
+- Documentation: Confluence
+- HR Portal: Workday
+- Time Tracking: Harvest
+
+IMPORTANT CONTACTS
+==================
+- IT Helpdesk: it-help@contoso.com / ext. 5555
+- HR Questions: hr-team@contoso.com
+- Facilities: facilities@contoso.com
+- Security: security@contoso.com

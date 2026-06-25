@@ -1,0 +1,19 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Azure Functions
+local.settings.json
+bin/
+obj/
+
+# OS
+.DS_Store
+Thumbs.db
